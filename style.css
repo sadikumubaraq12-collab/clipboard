@@ -1,0 +1,289 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+header {
+  text-align: center;
+  background-image: url(images/bg-header-desktop.png);
+  padding: 30px;
+  height: 100vh;
+  background-repeat: no-repeat;
+}
+header img {
+  width: 100px;
+}
+header p {
+  width: 500px;
+  margin: 20px auto;
+  opacity: 0.6;
+}
+.iOS {
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 20px;
+}
+.iOS:hover{
+  opacity: 0.7;
+  cursor: pointer;
+}
+.track {
+  text-align: center;
+}
+.track h2 {
+  font-size: 32px;
+  font-weight: 400;
+  margin: 20px 0;
+}
+.subtitle {
+  font-size: 20px;
+  opacity: 0.6;
+  width: 50%;
+  margin: auto;
+  margin-bottom: 40px;
+}
+.Quick {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+.Quick img {
+  margin-left: -30px;
+}
+.right {
+  text-align: left;
+}
+.right div {
+  margin-bottom: 50px;
+}
+.access {
+  text-align: center;
+  font-size: 22px;
+  margin-top: 50px;
+}
+.access p {
+  font-size: 20px;
+  font-weight: 400;
+  margin: 20px;
+  width: 500px;
+  margin: auto;
+  margin-top: 20px;
+}
+.work {
+  text-align: center;
+  justify-content: center;
+}
+.overall {
+  display: flex;
+  /* grid-template-columns: auto auto auto; */
+  text-align: center;
+  align-items: center;
+  margin-left: 70px;
+  margin-top: 30px;
+  justify-content: center;
+}
+.icon {
+  width: 300px;
+}
+.text {
+  width: 300px;
+}
+.mark {
+  width: 300px;
+}
+.logo {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  margin-top: 50px;
+  text-align: center;
+  margin-left: 30px;
+  justify-content: center;
+}
+.for {
+  display: flex;
+  padding: 20px;
+  text-align: center;
+  justify-content: center;
+  margin-top: 50px;
+}
+.free {
+  display: flex;
+  padding: 20px;
+  text-align: center;
+  justify-content: center;
+  opacity: 0.6;
+  width: 500px;
+  margin: 5px auto;
+}
+.style {
+  display: flex;
+  padding: 20px;
+  text-align: center;
+  justify-content: center;
+  gap: 20px;
+}
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: rgb(235, 231, 231);
+  padding-top: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-top: 100px;
+}
+footer .omo{
+  width: 100px;
+}
+.over {
+  display: flex;
+  gap: 50px;
+}
+.over ul li {
+  list-style: none;
+}
+.over li:hover{
+color:hsl(171, 66%, 44%);
+cursor: pointer;
+}
+footer div{
+  display: flex;
+  gap: 20px;
+}
+footer div img{
+  width: 30px;
+}
+footer div img:hover{
+filter: brightness(0) saturate(100%) invert(61%) sepia(53%) saturate(475%) hue-rotate(122deg) brightness(93%) contrast(88%);
+cursor: pointer;
+}
+button{
+  cursor: pointer;
+}
+.scr{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  gap:50px;
+}
+@media (max-width: 380px) {
+  header {
+    padding: 20px;
+  }
+  header h1 {
+    width: 95%;
+  }
+  header p {
+    width: 80%;
+  }
+  .style2 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    gap: 20px;
+    width: 80%;
+    margin: auto;
+  }
+  .track h2 {
+    width: 70%;
+    margin: auto;
+    font-weight: 600;
+  }
+  .subtitle {
+    width: 70%;
+    margin: 20px auto;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .Quick {
+    flex-direction: column;
+    margin: auto;
+  }
+  .Quick img {
+    width: 80%;
+  }
+  .right h4 {
+    text-align: center;
+    font-weight: 700;
+    font-size: 20px;
+  }
+  .rigt p {
+    text-align: center;
+    opacity: 0.6;
+    font-size: 16px;
+  }
+
+  .access h2 {
+    width: 70%;
+    margin: auto;
+    font-weight: 600;
+  }
+  .access p {
+    width: 70%;
+    margin: 20px auto;
+    font-size: 16px;
+    line-height: 1.5;
+    opacity: 0.6;
+  }
+  .access img {
+    width: 70%;
+  }
+  .work {
+    text-align: center;
+    justify-content: center;
+  }
+  .work p {
+    width: 70%;
+    margin: 20px auto;
+    font-size: 16px;
+    line-height: 1.5;
+    opacity: 0.6;
+  }
+  .overall {
+    flex-direction: column;
+    margin: auto;
+    gap: 50px;
+  }
+  .overall p{
+    opacity: 0.6;
+  }
+  .logo{
+     flex-direction: column;
+    margin: auto;
+    gap: 50px;
+    margin-top: 50px;
+  }
+  .OS{
+    padding: 20px;
+  }
+  .OS h3{
+    padding: 20px;
+  }
+  .OS p{
+     width: 80%;
+  }
+  .style{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    gap: 20px;
+    width: 80%;
+    margin: auto; 
+  }
+  .scr:{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  gap:35px;
+  }
+  .attribution{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+    padding: 40px 20px;
+    background-color: hsl(201, 11%, 66%);
+  }
+}
